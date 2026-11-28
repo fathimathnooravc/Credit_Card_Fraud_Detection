@@ -1,36 +1,59 @@
 # 💳 Credit Card Fraud Detection Using Machine Learning
 
-Credit Card Fraud Detection using Machine Learning Classification Techniques.
+A Machine Learning Classification Project
+
 
 ## Project Overview
 
-This project aims to identify fraudulent credit card transactions using Machine Learning algorithms.
+This project focuses on detecting fraudulent credit card transactions using Machine Learning classification algorithms. The main objective is to distinguish fraudulent transactions from normal transactions through data analysis and model evaluation.
 
-## Objectives
+## Dataset Information
 
-- Detect fraudulent transactions.
-- Analyze transaction patterns.
-- Compare Machine Learning algorithms.
-- Evaluate model performance.
+- Original Records: 284,807
+- Total Columns: 31
+- Normal Transactions (Before Cleaning): 284,315
+- Fraudulent Transactions (Before Cleaning): 492
+- Duplicate Records Removed: 1,081
+- Final Records: 283,726
 
-## Technologies Used
+Target Column: "Class"
+
+- 0 – Normal Transaction
+- 1 – Fraudulent Transaction
+
+
+## Dataset Source
+
+The dataset was obtained from Kaggle.
+
+[Credit Card Fraud Detection Dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+
+File used: `creditcard.csv`
+
+## Technologies & Tools
 
 - Python
 - Pandas
 - NumPy
 - Matplotlib
+- Seaborn
 - Scikit-learn
 - Google Colab
 
 ## Project Workflow
 
-1. Data Loading
-2. Data Preprocessing
-3. Exploratory Data Analysis
-4. Model Training
-5. Model Evaluation
-6. Algorithm Comparison
-7. Feature Importance Analysis
+1. Dataset Loading
+2. Data Exploration
+3. Exploratory Data Analysis (EDA)
+4. Data Visualization
+5. Duplicate Removal
+6. Feature Selection
+7. Train-Test Split
+8. Feature Scaling
+9. Model Training
+10. Model Evaluation
+11. Algorithm Comparison
+12. Feature Importance Analysis
 
 ## Machine Learning Algorithms
 
@@ -57,8 +80,10 @@ This project aims to identify fraudulent credit card transactions using Machine 
 
 This project demonstrates the application of Machine Learning classification techniques for credit card fraud detection.
 
-Two algorithms were implemented and evaluated. Random Forest achieved better overall performance, with 97% precision, 82% F1-score and 99.95% accuracy.
+Two algorithms were implemented and evaluated. Random Forest achieved better overall performance, with 97% precision, 71% recall, and an 82% F1-score for fraudulent transactions.
 
 ## Author
 
 Fathimath Noora VC
+
+Data Analyst | Machine Learning Enthusiast
