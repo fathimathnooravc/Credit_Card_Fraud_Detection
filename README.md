@@ -3,11 +3,11 @@
 A Machine Learning Classification Project
 
 
-## Project Overview
+## 📌 Project Overview
 
 This project focuses on detecting fraudulent credit card transactions using Machine Learning classification algorithms. The main objective is to distinguish fraudulent transactions from normal transactions through data analysis and model evaluation.
 
-## Dataset Information
+## 📊 Dataset Information
 
 - Original Records: 284,807
 - Total Columns: 31
@@ -22,7 +22,7 @@ Target Column: "Class"
 - 1 – Fraudulent Transaction
 
 
-## Dataset Source
+## 📂 Dataset Source
 
 The dataset was obtained from Kaggle.
 
@@ -30,7 +30,7 @@ The dataset was obtained from Kaggle.
 
 File used: `creditcard.csv`
 
-## Technologies & Tools
+## 🛠️ Technologies and Tools
 
 - Python
 - Pandas
@@ -40,7 +40,7 @@ File used: `creditcard.csv`
 - Scikit-learn
 - Google Colab
 
-## Project Workflow
+## 🔄 Project Workflow
 
 1. Dataset Loading
 2. Data Exploration
@@ -55,12 +55,12 @@ File used: `creditcard.csv`
 11. Algorithm Comparison
 12. Feature Importance Analysis
 
-## Machine Learning Algorithms
+## 🤖 Machine Learning Algorithms
 
 1. Logistic Regression
 2. Random Forest Classifier
 
-## Model Performance Comparison
+## 📈 Model Performance Comparison
 
 | Evaluation Metric | Logistic Regression | Random Forest |
 | --- | --- | --- |
@@ -69,14 +69,14 @@ File used: `creditcard.csv`
 | F1-Score | 11% | 82% |
 | Accuracy | 98% | 99.95% |
 
-## Key Findings
+## 🔍 Key Findings
 
 - Logistic Regression achieved higher recall for fraudulent transactions.
 - Random Forest achieved higher precision and F1-score.
 - Random Forest performed better overall in this project.
 - Feature importance analysis was used to identify important features.
 
-## Conclusion
+## 🎯 Conclusion
 
 This project demonstrates the application of Machine Learning classification techniques for credit card fraud detection.
 
